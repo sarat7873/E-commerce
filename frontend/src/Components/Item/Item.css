@@ -1,0 +1,127 @@
+.item {
+  width: 202px;
+  border: 1px solid rgb(0, 0, 0);
+  border-radius: 20px;
+  box-sizing: border-box;
+  transition: transform 0.6s ease;
+  margin: 10px auto; /* center horizontally and add spacing */
+}
+
+.item p {
+  margin: 9px 10px;
+  display: flex;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.item img {
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.item-prices {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  padding-bottom: 10px;
+}
+
+.item-price-new {
+  color: #374151;
+  font-size: 16px;
+  font-weight: 600;
+  padding-left: 50px;
+}
+
+.item-price-old {
+  color: #8c8c8c;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: line-through;
+}
+
+.item:hover {
+  transform: scale(1.1);
+}
+
+/* Responsive adjustments */
+
+/* Extra small devices (up to 320px) */
+@media (max-width: 320px) {
+  .item {
+    width: 140px;
+  }
+  .item img {
+    width: 140px;
+  }
+  .item p {
+    font-size: 12px;
+    margin: 6px 8px;
+  }
+  .item-price-new,
+  .item-price-old {
+    font-size: 13px;
+    padding-left: 15px;
+  }
+}
+
+/* Small devices (321px to 480px) */
+@media (min-width: 321px) and (max-width: 480px) {
+  .item {
+    width: 160px;
+  }
+  .item img {
+    width: 160px;
+  }
+  .item p {
+    font-size: 13px;
+    margin: 7px 9px;
+  }
+  .item-price-new,
+  .item-price-old {
+    font-size: 14px;
+    padding-left: 20px;
+  }
+}
+
+/* Medium devices (481px to 768px) */
+@media (min-width: 481px) and (max-width: 768px) {
+  .item {
+    width: 180px;
+  }
+  .item img {
+    width: 180px;
+  }
+  .item p {
+    font-size: 14px;
+    margin: 8px 10px;
+  }
+  .item-price-new,
+  .item-price-old {
+    font-size: 15px;
+    padding-left: 30px;
+  }
+}
+
+/* Large devices (769px and up) */
+@media (min-width: 769px) {
+  .item {
+    width: 202px;
+  }
+  .item img {
+    width: 202px;
+  }
+  .item p {
+    font-size: 14px;
+    margin: 9px 10px;
+  }
+  .item-price-new,
+  .item-price-old {
+    font-size: 16px;
+    padding-left: 50px;
+  }
+}

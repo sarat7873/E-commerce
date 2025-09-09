@@ -1,0 +1,26 @@
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.hero-image {
+  width: 100%;       /* make image full width of its container */
+  max-width: none;   /* remove any max-width restriction */
+  height: auto;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .hero-image {
+    width: 100%;
+    height: auto;
+  }
+}

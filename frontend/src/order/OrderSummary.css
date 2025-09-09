@@ -1,0 +1,85 @@
+.order-summary-page {
+  max-width: 600px;
+  width: 90%;
+  margin: 4rem auto;
+  padding: 2rem;
+  background: #e6e0e0;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.order-summary-page h2 {
+  margin-bottom: 1.5rem;
+  font-size: 24px;
+  text-align: center;
+}
+
+.order-summary-page p {
+  margin: 0.5rem 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.order-summary-page button {
+  margin-top: 2rem;
+  padding: 10px 20px;
+  border: none;
+  background: #542bb9;
+  color: #f1f1f1;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  width: 100%;
+}
+
+/* Phones: 320px - 480px */
+@media (max-width: 480px) {
+  .order-summary-page {
+    padding: 1rem;
+  }
+
+  .order-summary-page h2 {
+    font-size: 20px;
+  }
+
+  .order-summary-page p {
+    font-size: 14px;
+  }
+
+  .order-summary-page button {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+}
+
+/* Tablets: 481px - 768px */
+@media (min-width: 481px) and (max-width: 768px) {
+  .order-summary-page {
+    padding: 1.5rem;
+  }
+
+  .order-summary-page p {
+    font-size: 15px;
+  }
+}
+
+/* Laptops: 1024px - 1440px */
+@media (min-width: 1024px) and (max-width: 1440px) {
+  .order-summary-page {
+    max-width: 700px;
+    padding: 2.5rem;
+  }
+
+  .order-summary-page h2 {
+    font-size: 26px;
+  }
+
+  .order-summary-page p {
+    font-size: 17px;
+  }
+
+  .order-summary-page button {
+    font-size: 17px;
+    padding: 12px 24px;
+  }
+}

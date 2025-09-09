@@ -1,0 +1,89 @@
+.popular3 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 2rem 1rem;
+  min-height: 70vh;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.popular3 h1 {
+  color: #171717;
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.popular3 hr {
+  width: 200px;
+  height: 6px;
+  border-radius: 10px;
+  background-color: rgb(17, 236, 47);
+  margin-bottom: 30px;
+  border: none;
+}
+
+.popular3-item {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+/* Phones (≤ 480px) */
+@media (max-width: 480px) {
+  .popular3 {
+    padding: 1.5rem 1rem;
+  }
+
+  .popular3 h1 {
+    font-size: 1.75rem;
+  }
+
+  .popular3 hr {
+    width: 150px;
+    height: 4px;
+  }
+
+  .popular3-item {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+}
+
+/* Tablets (481px–768px) */
+@media (min-width: 481px) and (max-width: 768px) {
+  .popular3 h1 {
+    font-size: 2rem;
+  }
+
+  .popular3 hr {
+    width: 160px;
+  }
+
+  .popular3-item {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* Laptops & Desktops (≥ 769px) */
+@media (min-width: 769px) {
+  .popular3 {
+    padding: 3rem 2rem;
+  }
+
+  .popular3 h1 {
+    font-size: 2.5rem;
+  }
+
+  .popular3-item {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

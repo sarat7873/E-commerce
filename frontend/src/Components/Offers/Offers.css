@@ -1,0 +1,120 @@
+.offers {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: linear-gradient(180deg, #47dcfd, #e1ffea22 60%);
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  gap: 2rem;
+  flex-wrap: wrap;
+  box-sizing: border-box;
+}
+
+.offers-left {
+  flex: 1 1 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.offers-left h1 {
+  color: #171717;
+  font-size: 2.5rem;
+}
+
+.offers-left p {
+  color: #171717;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.offers-left button {
+  width: 200px;
+  padding: 0.75rem 1rem;
+  border-radius: 35px;
+  background: #ff4141;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  margin-top: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.offers-left button:hover {
+  background-color: #d93636;
+}
+
+.offers-right {
+  flex: 1 1 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.offers-right img {
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+}
+
+/* -------------------- Responsive -------------------- */
+
+/* Phones (up to 480px) */
+@media (max-width: 480px) {
+  .offers {
+    flex-direction: column;
+    padding: 1.5rem 1rem;
+  }
+
+  .offers-left h1 {
+    font-size: 1.8rem;
+  }
+
+  .offers-left p {
+    font-size: 1rem;
+  }
+
+  .offers-left button {
+    width: 100%;
+  }
+}
+
+/* Tablets (481px to 768px) */
+@media (min-width: 481px) and (max-width: 768px) {
+  .offers {
+    flex-direction: column;
+    padding: 2rem;
+  }
+
+  .offers-left h1 {
+    font-size: 2rem;
+  }
+
+  .offers-left p {
+    font-size: 1.1rem;
+  }
+}
+
+/* Laptops and desktops (769px and up) */
+@media (min-width: 769px) {
+  .offers {
+    flex-direction: row;
+    padding: 2rem 3rem;
+  }
+
+  .offers-left h1 {
+    font-size: 2.5rem;
+  }
+
+  .offers-left p {
+    font-size: 1.25rem;
+  }
+}
