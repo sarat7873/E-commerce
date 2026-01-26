@@ -1,6 +1,6 @@
 .descriptionbox {
   padding: 20px;
-  background-color: #fff;
+  background: #fff;
   border-radius: 12px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
   box-sizing: border-box;
@@ -11,7 +11,7 @@
   gap: 20px;
   margin-bottom: 20px;
   border-bottom: 2px solid #eee;
-  flex-wrap: wrap; /* allow wrapping on very small widths */
+  flex-wrap: wrap;
 }
 
 .descriptionbox-nav-box {
@@ -19,8 +19,8 @@
   padding: 10px 15px;
   cursor: pointer;
   border-bottom: 3px solid transparent;
-  transition: all 0.3s ease;
-  white-space: nowrap; /* prevent nav items from breaking mid-word */
+  transition: 0.3s ease;
+  white-space: nowrap;
 }
 
 .descriptionbox-nav-box:hover {
@@ -37,34 +37,15 @@
   color: #333;
 }
 
-/* Responsive Breakpoints */
-
-/* Very small devices (up to 320px) */
-@media (max-width: 320px) {
+@media (max-width: 1024px) {
   .descriptionbox {
-    padding: 12px 10px;
-  }
-
-  .descriptionbox-navigator {
-    flex-direction: column;
-    gap: 12px;
-  }
-
-  .descriptionbox-nav-box {
-    font-size: 14px;
-    padding: 8px 12px;
-    border-bottom-width: 2px;
-  }
-
-  .descriptionbox-description {
-    font-size: 14px;
+    padding: 18px;
   }
 }
 
-/* Small devices (321px to 480px) */
-@media (min-width: 321px) and (max-width: 480px) {
+@media (max-width: 768px) {
   .descriptionbox {
-    padding: 15px 12px;
+    padding: 15px;
   }
 
   .descriptionbox-navigator {
@@ -82,45 +63,28 @@
   }
 }
 
-/* Medium devices (481px to 768px) */
-@media (min-width: 481px) and (max-width: 768px) {
+@media (max-width: 480px) {
   .descriptionbox {
-    padding: 15px 20px;
-  }
-
-  .descriptionbox-navigator {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 18px;
+    padding: 12px;
   }
 
   .descriptionbox-nav-box {
-    font-size: 16px;
-    padding: 10px 15px;
+    font-size: 14px;
+    padding: 8px 12px;
+    border-bottom-width: 2px;
   }
 
   .descriptionbox-description {
-    font-size: 16px;
+    font-size: 14px;
   }
 }
 
-/* Larger devices (769px and above) */
-@media (min-width: 769px) {
-  .descriptionbox {
-    padding: 20px;
-  }
-
-  .descriptionbox-navigator {
-    flex-direction: row;
-    gap: 20px;
-  }
-
+@media (max-width: 360px) {
   .descriptionbox-nav-box {
-    font-size: 16px;
-    padding: 10px 15px;
+    font-size: 13px;
   }
 
   .descriptionbox-description {
-    font-size: 16px;
+    font-size: 13px;
   }
 }

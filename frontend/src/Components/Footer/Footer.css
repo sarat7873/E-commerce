@@ -20,7 +20,7 @@
   display: flex;
   justify-content: center;
   gap: 20px;
-  flex-wrap: wrap; /* wrap links on small screens */
+  flex-wrap: wrap;
 }
 
 .footer-links li {
@@ -43,7 +43,7 @@
   justify-content: center;
   gap: 15px;
   margin-bottom: 20px;
-  flex-wrap: wrap; /* wrap icons on narrow widths */
+  flex-wrap: wrap;
 }
 
 .footer-icon-container img {
@@ -67,76 +67,85 @@
   font-size: 15px;
 }
 
-/* Responsive adjustments */
-
-/* Extra small devices — phones < 320px */
 @media (max-width: 320px) {
   .footer {
     padding: 20px 10px;
   }
+
   .footer-links li a {
     font-size: 13px;
   }
+
   .footer-icon-container img {
     max-width: 22px;
   }
+
   .footer p {
     font-size: 12px;
   }
 }
 
-/* Small devices — phones 321px to 480px */
 @media (min-width: 321px) and (max-width: 480px) {
   .footer {
     padding: 20px 15px;
   }
+
   .footer-links {
     gap: 12px;
   }
+
   .footer-links li a {
     font-size: 14px;
   }
+
   .footer-icon-container img {
     max-width: 25px;
   }
+
   .footer p {
     font-size: 13px;
   }
 }
 
-/* Medium devices — tablets 481px to 768px */
 @media (min-width: 481px) and (max-width: 768px) {
   .footer {
     padding: 25px 20px;
   }
+
   .footer-links {
     gap: 15px;
   }
+
   .footer-links li a {
     font-size: 15px;
   }
+
   .footer-icon-container img {
     max-width: 28px;
   }
+
   .footer p {
     font-size: 14px;
   }
 }
 
-/* Large devices — desktops and laptops 769px and up */
 @media (min-width: 769px) {
   .footer {
     padding: 30px 40px;
   }
+
   .footer-links {
     gap: 20px;
   }
+
   .footer-links li a {
     font-size: 16px;
   }
+
   .footer-icon-container img {
     max-width: 30px;
   }
+
   .footer p {
     font-size: 15px;
   }

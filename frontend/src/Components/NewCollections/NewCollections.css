@@ -4,7 +4,7 @@
   align-items: center;
   gap: 10px;
   margin-bottom: 80px;
-  padding: 0 16px; /* padding for small screens */
+  padding: 0 16px;
   box-sizing: border-box;
 }
 
@@ -34,7 +34,6 @@
   box-sizing: border-box;
 }
 
-/* Large tablets and small laptops */
 @media (max-width: 1024px) {
   .collections {
     grid-template-columns: repeat(3, 1fr);
@@ -48,7 +47,6 @@
   }
 }
 
-/* Tablets and larger phones */
 @media (max-width: 768px) {
   .collections {
     grid-template-columns: repeat(2, 1fr);
@@ -66,7 +64,6 @@
   }
 }
 
-/* Small phones */
 @media (max-width: 480px) {
   .collections {
     grid-template-columns: 1fr;

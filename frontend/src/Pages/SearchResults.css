@@ -1,3 +1,5 @@
+/* ================= Search Products Grid ================= */
+
 .search-products-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
@@ -5,10 +7,8 @@
   max-width: 1200px;        
   margin: 0 auto;            
   padding: 10px;
-  display: flex;
-  justify-content: center;
+  box-sizing: border-box;
 }
-
 
 .item-link {
   text-decoration: none;
@@ -44,6 +44,7 @@
   display: flex;
   gap: 8px;
   margin-top: 5px;
+  align-items: center;
 }
 
 .item-price-new {
@@ -54,8 +55,7 @@
 .item-price-old {
   text-decoration: line-through;
   color: #777;
-  position: relative;
-  right: 40px;
+  margin-left: 10px;
 }
 
 .no {
@@ -66,10 +66,13 @@
   margin-top: 30px;
 }
 
-/* Phones (max-width: 480px) */
+/* ================= Responsive Breakpoints ================= */
+
+/* Small Phones (≤480px) */
 @media (max-width: 480px) {
   .search-products-grid {
     grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 15px;
   }
 
   .item img {
@@ -81,12 +84,19 @@
   .item-price-old {
     font-size: 14px;
   }
+
+  .item-prices {
+    flex-direction: column;
+    gap: 4px;
+    align-items: flex-start;
+  }
 }
 
 /* Tablets (481px – 768px) */
 @media (min-width: 481px) and (max-width: 768px) {
   .search-products-grid {
     grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 20px;
   }
 
   .item img {

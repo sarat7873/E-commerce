@@ -32,7 +32,6 @@
   justify-content: center;
 }
 
-/* Phones (≤ 480px) */
 @media (max-width: 480px) {
   .popular {
     padding: 1.5rem 1rem;
@@ -49,7 +48,6 @@
   }
 }
 
-/* Tablets (481px–768px) */
 @media (min-width: 481px) and (max-width: 768px) {
   .popular h1 {
     font-size: 2rem;
@@ -62,7 +60,6 @@
   }
 }
 
-/* Laptops & Desktops (≥ 769px) */
 @media (min-width: 769px) {
   .popular {
     padding: 3rem 2rem;

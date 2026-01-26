@@ -6,6 +6,7 @@
   background: #e6e0e0;
   border-radius: 12px;
   box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  box-sizing: border-box;
 }
 
 .order-summary-page h2 {
@@ -30,9 +31,13 @@
   cursor: pointer;
   font-size: 16px;
   width: 100%;
+  transition: background 0.3s ease;
 }
 
-/* Phones: 320px - 480px */
+.order-summary-page button:hover {
+  background: #3f1f91;
+}
+
 @media (max-width: 480px) {
   .order-summary-page {
     padding: 1rem;
@@ -52,19 +57,26 @@
   }
 }
 
-/* Tablets: 481px - 768px */
 @media (min-width: 481px) and (max-width: 768px) {
   .order-summary-page {
     padding: 1.5rem;
   }
 
+  .order-summary-page h2 {
+    font-size: 22px;
+  }
+
   .order-summary-page p {
     font-size: 15px;
   }
+
+  .order-summary-page button {
+    font-size: 15px;
+    padding: 10px 20px;
+  }
 }
 
-/* Laptops: 1024px - 1440px */
-@media (min-width: 1024px) and (max-width: 1440px) {
+@media (min-width: 769px) and (max-width: 1440px) {
   .order-summary-page {
     max-width: 700px;
     padding: 2.5rem;

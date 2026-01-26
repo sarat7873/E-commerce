@@ -9,6 +9,7 @@
     margin: 0px 170px;
     justify-content: space-between;
     align-items: center;
+    gap: 10px;
 }
 
 .shopcategory-sort {
@@ -33,7 +34,6 @@
     flex-direction: column;
 }
 
-
 .shopcategory-dropdown button {
     all: unset;
     padding: 10px 15px;
@@ -55,92 +55,68 @@
 .shopcategory-products {
     margin: 20px 170px;
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-columns: repeat(4, 1fr);
     row-gap: 50px;
-  
+    gap: 20px;
 }
 
 .shopcategory-loadmore {
     display: flex;
     justify-content: center;
     align-items: center;
-    margin: 70px auto;
-    width: 200px;
-    height: 60px;
-    border-radius: 75px;
-    background: #ededed;
-    color: #272424;
-    font-size: 18px;
+    margin: 20px auto;
+    padding: 12px 20px;
+    width: 150px;
+    height: 50px;
+    border-radius: 40px;
+    background-color: white;
+    color: rgb(6, 6, 6);
+    text-align: center;
+    font-size: 16px;
     font-weight: 500;
+    border: 1px solid #888;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    position: relative;
+    top: 10px;
 }
 
-
-@media screen and (max-width: 768px) {
+/* Laptops & Medium Devices */
+@media (max-width: 1024px) {
     .shopcategory-products {
-        grid-template-columns: 1fr 1fr;
-        margin: 20px 40px;
-        row-gap: 40px;
+        margin: 20px 5%;
     }
 
     .shopcategory-indexSort {
-        margin: 0px 40px;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 10px;
+        margin: 0px 5%;
     }
 }
-.shopcategory-loadmore {
-  margin: 20px auto;
-  padding: 12px 20px;
-  background-color: white;
-  color: rgb(6, 6, 6);
-  text-align: center;
-  width: fit-content;
-  cursor: pointer;
-  border-radius: 10px;
-  font-size: 16px;
-  transition: background 0.3s ease;
-  position: relative;
-  top: 10px;
-  height: 50px;
-  width: 150px;
-  position: relative;
-  padding: 10px 20px;
-  border-radius: 40px;
-  border: 1px solid #888;
-  cursor: pointer;
-}
- 
-@media (max-width: 1024px) {
-  .shopcategory-products {
-    margin: 20px 5%;
-  }
 
-  .shopcategory-indexSort {
-    margin: 0px 5%;
-  }
-}
-
-/* PHONES & SMALL DEVICES */
+/* Tablets & Large Phones */
 @media (max-width: 768px) {
-  .shopcategory-indexSort {
-    flex-direction: column;
-    align-items: flex-start;
-  }
+    .shopcategory-indexSort {
+        flex-direction: column;
+        align-items: flex-start;
+    }
 
-  .shopcategory-products {
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
-  }
+    .shopcategory-products {
+        grid-template-columns: 1fr 1fr;
+        row-gap: 40px;
+        gap: 30px;
+    }
 }
 
-/* SMALLER PHONES */
+/* Small Phones */
 @media (max-width: 480px) {
-  .shopcategory-products {
-    grid-template-columns: 1fr;
-  }
+    .shopcategory-products {
+        grid-template-columns: 1fr;
+    }
 
-  .shopcategory-sort {
-    width: 100%;
-  }
+    .shopcategory-sort {
+        width: 100%;
+    }
+
+    .shopcategory-banner {
+        width: 95%;
+    }
 }

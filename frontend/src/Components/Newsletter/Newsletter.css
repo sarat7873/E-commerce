@@ -71,9 +71,6 @@
   transition: all 0.3s ease;
 }
 
-/* Responsive Breakpoints */
-
-/* Small phones (up to 480px) */
 @media (max-width: 480px) {
   .newsletter-container h1 {
     font-size: 1.5rem;
@@ -97,7 +94,6 @@
   }
 }
 
-/* Tablets (481px to 768px) */
 @media (min-width: 481px) and (max-width: 768px) {
   .newsletter-input {
     flex-direction: column;
@@ -110,7 +106,6 @@
   }
 }
 
-/* Large devices (769px and up) */
 @media (min-width: 769px) {
   .newsletter-input {
     flex-direction: row;
